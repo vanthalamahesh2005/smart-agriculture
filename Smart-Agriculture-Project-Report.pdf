@@ -1,0 +1,709 @@
+%PDF-1.3
+%ºß¬à
+3 0 obj
+<</Type /Page
+/Parent 1 0 R
+/Resources 2 0 R
+/MediaBox [0 0 595.2799999999999727 841.8899999999999864]
+/Contents 4 0 R
+>>
+endobj
+4 0 obj
+<<
+/Length 8269
+>>
+stream
+0.200025 w
+0 G
+0.05 0.44 0.12 rg
+0. 841.8899999999999864 595.2799999999999727 -95. re
+f
+BT
+/F2 22 Tf
+25.2999999999999972 TL
+1. g
+45. 799.8899999999999864 Td
+(Smart Agriculture) Tj
+ET
+BT
+/F1 11 Tf
+12.6499999999999986 TL
+1. g
+45. 777.8899999999999864 Td
+(AI-Powered Farming, IoT Telemetry, Crop Doctor & Telugu Voice Platform) Tj
+ET
+BT
+/F1 9 Tf
+10.3499999999999996 TL
+1. g
+45. 761.8899999999999864 Td
+(Project Documentation & Technical Overview) Tj
+ET
+BT
+/F2 13 Tf
+14.9499999999999993 TL
+0.078 0.439 0.129 rg
+45. 719.8899999999999864 Td
+(1. Project Overview) Tj
+ET
+0.73 0.97 0.82 RG
+1.2 w
+45. 713.8899999999999864 m
+550.2799999999999727 713.8899999999999864 l
+S
+BT
+/F1 10 Tf
+11.5 TL
+0.176 0.216 0.282 rg
+45. 697.8899999999999864 Td
+(Smart Agriculture is a modern, responsive, AI-powered farming platform designed to help farmers monitor crop) Tj
+ET
+BT
+/F1 10 Tf
+11.5 TL
+0.176 0.216 0.282 rg
+45. 683.8899999999999864 Td
+(health, manage irrigation, detect leaf diseases and pest attacks, check APMC market prices across all 28 Indian) Tj
+ET
+BT
+/F1 10 Tf
+11.5 TL
+0.176 0.216 0.282 rg
+45. 669.8899999999999864 Td
+(states, and interact using Telugu or English voice commands.) Tj
+ET
+BT
+/F2 13 Tf
+14.9499999999999993 TL
+0.078 0.439 0.129 rg
+45. 649.8899999999999864 Td
+(2. Technology Stack) Tj
+ET
+0.73 0.97 0.82 RG
+1.2 w
+45. 643.8899999999999864 m
+550.2799999999999727 643.8899999999999864 l
+S
+BT
+/F2 10 Tf
+11.5 TL
+0.078 0.325 0.176 rg
+51. 627.8899999999999864 Td
+(• Frontend Framework: ) Tj
+ET
+BT
+/F1 10 Tf
+11.5 TL
+0.2 0.255 0.333 rg
+164.5999999999999943 627.8899999999999864 Td
+(React 18, Vite 6, React Router \(HashRouter\), Tailwind CSS v3 \(Dark-Emerald) Tj
+ET
+BT
+/F1 10 Tf
+11.5 TL
+0.2 0.255 0.333 rg
+61. 613.8899999999999864 Td
+(Glassmorphic UI + Light Mode\).) Tj
+ET
+BT
+/F2 10 Tf
+11.5 TL
+0.078 0.325 0.176 rg
+51. 595.8899999999999864 Td
+(• Data Visualization: ) Tj
+ET
+BT
+/F1 10 Tf
+11.5 TL
+0.2 0.255 0.333 rg
+149.8000000000000114 595.8899999999999864 Td
+(Recharts \(AreaChart, BarChart, LineChart, PieChart\) and Lucide React icons.) Tj
+ET
+BT
+/F2 10 Tf
+11.5 TL
+0.078 0.325 0.176 rg
+51. 577.8899999999999864 Td
+(• AI & Computer Vision: ) Tj
+ET
+BT
+/F1 10 Tf
+11.5 TL
+0.2 0.255 0.333 rg
+167.1999999999999886 577.8899999999999864 Td
+(Roboflow Hosted Inference API \(tomato-leaf-disease-rxcft/3\) + Client-Side) Tj
+ET
+BT
+/F1 10 Tf
+11.5 TL
+0.2 0.255 0.333 rg
+61. 563.8899999999999864 Td
+(TensorFlow.js MobileNet v2 & HSV Leaf Pathology Analyzer.) Tj
+ET
+BT
+/F2 10 Tf
+11.5 TL
+0.078 0.325 0.176 rg
+51. 545.8899999999999864 Td
+(• Backend Proxy: ) Tj
+ET
+BT
+/F1 10 Tf
+11.5 TL
+0.2 0.255 0.333 rg
+137.1999999999999886 545.8899999999999864 Td
+(Node.js HTTP proxy server \(server/index.js\) storing ROBOFLOW_API_KEY securely in .env.) Tj
+ET
+BT
+/F2 10 Tf
+11.5 TL
+0.078 0.325 0.176 rg
+51. 527.8899999999999864 Td
+(• Voice & Offline Support: ) Tj
+ET
+BT
+/F1 10 Tf
+11.5 TL
+0.2 0.255 0.333 rg
+175.5999999999999659 527.8899999999999864 Td
+(Web Speech API \(Telugu te-IN & English en-IN\) and LocalStorage persistence for) Tj
+ET
+BT
+/F1 10 Tf
+11.5 TL
+0.2 0.255 0.333 rg
+61. 513.8899999999999864 Td
+(offline crop guides.) Tj
+ET
+BT
+/F2 13 Tf
+14.9499999999999993 TL
+0.078 0.439 0.129 rg
+45. 495.8899999999999864 Td
+(3. Core Modules & Pages) Tj
+ET
+0.73 0.97 0.82 RG
+1.2 w
+45. 489.8899999999999864 m
+550.2799999999999727 489.8899999999999864 l
+S
+BT
+/F2 10 Tf
+11.5 TL
+0.078 0.325 0.176 rg
+51. 473.8899999999999864 Td
+(• Main Dashboard \(/\): ) Tj
+ET
+BT
+/F1 10 Tf
+11.5 TL
+0.2 0.255 0.333 rg
+155.0999999999999659 473.8899999999999864 Td
+(KPI cards \(Total Fields, Total Area, Crops Growing, AI Health Score\), interactive aerial) Tj
+ET
+BT
+/F1 10 Tf
+11.5 TL
+0.2 0.255 0.333 rg
+61. 459.8899999999999864 Td
+(field map with clickable plot pins, Field Health Overview donut chart, Weather Today, Soil Health Summary,) Tj
+ET
+BT
+/F1 10 Tf
+11.5 TL
+0.2 0.255 0.333 rg
+61. 445.8899999999999864 Td
+(Upcoming Tasks, Soil Moisture Trend, and Crop Distribution.) Tj
+ET
+BT
+/F2 10 Tf
+11.5 TL
+0.078 0.325 0.176 rg
+51. 427.8899999999999864 Td
+(• Crop Doctor \(/disease\): ) Tj
+ET
+BT
+/F1 10 Tf
+11.5 TL
+0.2 0.255 0.333 rg
+172.2000000000000455 427.8899999999999864 Td
+(Upload or capture leaf photos. Supports Roboflow Tomato AI \(Base64 via) Tj
+ET
+BT
+/F1 10 Tf
+11.5 TL
+0.2 0.255 0.333 rg
+61. 413.8899999999999864 Td
+(/api/roboflow-detect\) and Local TensorFlow.js. Validates against non-crop images \(animals, humans, vehicles\),) Tj
+ET
+BT
+/F1 10 Tf
+11.5 TL
+0.2 0.255 0.333 rg
+61. 399.8899999999999864 Td
+(shows crop name, healthy/diseased status, severity, symptoms, causes, organic/chemical treatments,) Tj
+ET
+BT
+/F1 10 Tf
+11.5 TL
+0.2 0.255 0.333 rg
+61. 385.8899999999999864 Td
+(preventive measures, health history, and offline saved guides.) Tj
+ET
+BT
+/F2 10 Tf
+11.5 TL
+0.078 0.325 0.176 rg
+51. 367.8899999999999864 Td
+(• Crop Management \(/crops\): ) Tj
+ET
+BT
+/F1 10 Tf
+11.5 TL
+0.2 0.255 0.333 rg
+191.5999999999999943 367.8899999999999864 Td
+(Add, edit, delete, search, and filter crops by growth stage with direct Crop Doctor) Tj
+ET
+BT
+/F1 10 Tf
+11.5 TL
+0.2 0.255 0.333 rg
+61. 353.8899999999999864 Td
+(launch buttons.) Tj
+ET
+BT
+/F2 10 Tf
+11.5 TL
+0.078 0.325 0.176 rg
+51. 335.8899999999999864 Td
+(• Autonomous Fleet \(/fleet\): ) Tj
+ET
+BT
+/F1 10 Tf
+11.5 TL
+0.2 0.255 0.333 rg
+185.5000000000000284 335.8899999999999864 Td
+(Interactive Agri-Drone Sprayer #01 and Smart Tractor GPS #01 controls with) Tj
+ET
+BT
+/F1 10 Tf
+11.5 TL
+0.2 0.255 0.333 rg
+61. 321.8899999999999864 Td
+(coverage analytics.) Tj
+ET
+BT
+/F2 10 Tf
+11.5 TL
+0.078 0.325 0.176 rg
+51. 303.8899999999999864 Td
+(• AI Assistant \(/assistant\): ) Tj
+ET
+BT
+/F1 10 Tf
+11.5 TL
+0.2 0.255 0.333 rg
+178.1000000000000227 303.8899999999999864 Td
+(Bilingual Telugu & English chat with Auto-Voice Readout \(te-IN\), per-message) Tj
+ET
+BT
+/F1 10 Tf
+11.5 TL
+0.2 0.255 0.333 rg
+61. 289.8899999999999864 Td
+(translation, and voice commands.) Tj
+ET
+BT
+/F2 10 Tf
+11.5 TL
+0.078 0.325 0.176 rg
+51. 271.8899999999999864 Td
+(• Market Prices \(/market\): ) Tj
+ET
+BT
+/F1 10 Tf
+11.5 TL
+0.2 0.255 0.333 rg
+174.8000000000000398 271.8899999999999864 Td
+(Live APMC Mandi rates, 7-day price trend charts, SMS alerts, and a searchable) Tj
+ET
+BT
+/F1 10 Tf
+11.5 TL
+0.2 0.255 0.333 rg
+61. 257.8899999999999864 Td
+(directory of all 28 Indian States and their major crops.) Tj
+ET
+BT
+/F2 10 Tf
+11.5 TL
+0.078 0.325 0.176 rg
+51. 239.8899999999999864 Td
+(• Weather, Soil & Irrigation: ) Tj
+ET
+BT
+/F1 10 Tf
+11.5 TL
+0.2 0.255 0.333 rg
+183.7999999999999829 239.8899999999999864 Td
+(7-day agro-forecast with spray window advisories, multi-depth IoT soil moisture) Tj
+ET
+BT
+/F1 10 Tf
+11.5 TL
+0.2 0.255 0.333 rg
+61. 225.8899999999999864 Td
+(probes, NPK levels, and smart pump automation.) Tj
+ET
+BT
+/F2 10 Tf
+11.5 TL
+0.078 0.325 0.176 rg
+51. 207.8899999999999864 Td
+(• Additional Modules: ) Tj
+ET
+BT
+/F1 10 Tf
+11.5 TL
+0.2 0.255 0.333 rg
+157.4000000000000057 207.8899999999999864 Td
+(Satellite NDVI Monitoring \(/satellite\), AI Crop & Fertilizer Calculator \(/recommendations\),) Tj
+ET
+BT
+/F1 10 Tf
+11.5 TL
+0.2 0.255 0.333 rg
+61. 193.8899999999999864 Td
+(Government Schemes & Eligibility Calculator \(/schemes\), Notifications \(/notifications\), Farmer Profile \(/profile\),) Tj
+ET
+BT
+/F1 10 Tf
+11.5 TL
+0.2 0.255 0.333 rg
+61. 179.8899999999999864 Td
+(and Settings \(/settings\).) Tj
+ET
+BT
+/F2 13 Tf
+14.9499999999999993 TL
+0.078 0.439 0.129 rg
+45. 161.8899999999999864 Td
+(4. Setup & Running Instructions) Tj
+ET
+0.73 0.97 0.82 RG
+1.2 w
+45. 155.8899999999999864 m
+550.2799999999999727 155.8899999999999864 l
+S
+BT
+/F2 10 Tf
+11.5 TL
+0.078 0.325 0.176 rg
+51. 139.8899999999999864 Td
+(• Install Dependencies: ) Tj
+ET
+BT
+/F1 10 Tf
+11.5 TL
+0.2 0.255 0.333 rg
+164.4000000000000341 139.8899999999999864 Td
+(npm install) Tj
+ET
+BT
+/F2 10 Tf
+11.5 TL
+0.078 0.325 0.176 rg
+51. 121.8899999999999864 Td
+(• Configure Roboflow Key: ) Tj
+ET
+BT
+/F1 10 Tf
+11.5 TL
+0.2 0.255 0.333 rg
+181.7999999999999829 121.8899999999999864 Td
+(Set ROBOFLOW_API_KEY and) Tj
+ET
+BT
+/F1 10 Tf
+11.5 TL
+0.2 0.255 0.333 rg
+61. 107.8899999999999864 Td
+(ROBOFLOW_MODEL_ID=tomato-leaf-disease-rxcft/3 in .env) Tj
+ET
+BT
+/F2 10 Tf
+11.5 TL
+0.078 0.325 0.176 rg
+51. 89.8899999999999864 Td
+(• Start Backend Proxy: ) Tj
+ET
+BT
+/F1 10 Tf
+11.5 TL
+0.2 0.255 0.333 rg
+162.6000000000000227 89.8899999999999864 Td
+(npm run server \(runs on http://localhost:5001\)) Tj
+ET
+endstream
+endobj
+5 0 obj
+<</Type /Page
+/Parent 1 0 R
+/Resources 2 0 R
+/MediaBox [0 0 595.2799999999999727 841.8899999999999864]
+/Contents 6 0 R
+>>
+endobj
+6 0 obj
+<<
+/Length 550
+>>
+stream
+1.2 w
+0.73 0.97 0.82 RG
+BT
+/F2 10 Tf
+11.5 TL
+0.078 0.325 0.176 rg
+51. 791.8899999999999864 Td
+(• Start Frontend Server: ) Tj
+ET
+BT
+/F1 10 Tf
+11.5 TL
+0.2 0.255 0.333 rg
+167.7000000000000455 791.8899999999999864 Td
+(npm run dev -- --host \(runs on http://localhost:5173\)) Tj
+ET
+BT
+/F2 10 Tf
+11.5 TL
+0.078 0.325 0.176 rg
+51. 773.8899999999999864 Td
+(• Demo Login: ) Tj
+ET
+BT
+/F1 10 Tf
+11.5 TL
+0.2 0.255 0.333 rg
+123.1000000000000227 773.8899999999999864 Td
+(Navigate to /#/login and sign in with username "ytc pedabayalu" and password "ytc@123".) Tj
+ET
+endstream
+endobj
+1 0 obj
+<</Type /Pages
+/Kids [3 0 R 5 0 R ]
+/Count 2
+>>
+endobj
+7 0 obj
+<<
+/Type /Font
+/BaseFont /Helvetica
+/Subtype /Type1
+/Encoding /WinAnsiEncoding
+/FirstChar 32
+/LastChar 255
+>>
+endobj
+8 0 obj
+<<
+/Type /Font
+/BaseFont /Helvetica-Bold
+/Subtype /Type1
+/Encoding /WinAnsiEncoding
+/FirstChar 32
+/LastChar 255
+>>
+endobj
+9 0 obj
+<<
+/Type /Font
+/BaseFont /Helvetica-Oblique
+/Subtype /Type1
+/Encoding /WinAnsiEncoding
+/FirstChar 32
+/LastChar 255
+>>
+endobj
+10 0 obj
+<<
+/Type /Font
+/BaseFont /Helvetica-BoldOblique
+/Subtype /Type1
+/Encoding /WinAnsiEncoding
+/FirstChar 32
+/LastChar 255
+>>
+endobj
+11 0 obj
+<<
+/Type /Font
+/BaseFont /Courier
+/Subtype /Type1
+/Encoding /WinAnsiEncoding
+/FirstChar 32
+/LastChar 255
+>>
+endobj
+12 0 obj
+<<
+/Type /Font
+/BaseFont /Courier-Bold
+/Subtype /Type1
+/Encoding /WinAnsiEncoding
+/FirstChar 32
+/LastChar 255
+>>
+endobj
+13 0 obj
+<<
+/Type /Font
+/BaseFont /Courier-Oblique
+/Subtype /Type1
+/Encoding /WinAnsiEncoding
+/FirstChar 32
+/LastChar 255
+>>
+endobj
+14 0 obj
+<<
+/Type /Font
+/BaseFont /Courier-BoldOblique
+/Subtype /Type1
+/Encoding /WinAnsiEncoding
+/FirstChar 32
+/LastChar 255
+>>
+endobj
+15 0 obj
+<<
+/Type /Font
+/BaseFont /Times-Roman
+/Subtype /Type1
+/Encoding /WinAnsiEncoding
+/FirstChar 32
+/LastChar 255
+>>
+endobj
+16 0 obj
+<<
+/Type /Font
+/BaseFont /Times-Bold
+/Subtype /Type1
+/Encoding /WinAnsiEncoding
+/FirstChar 32
+/LastChar 255
+>>
+endobj
+17 0 obj
+<<
+/Type /Font
+/BaseFont /Times-Italic
+/Subtype /Type1
+/Encoding /WinAnsiEncoding
+/FirstChar 32
+/LastChar 255
+>>
+endobj
+18 0 obj
+<<
+/Type /Font
+/BaseFont /Times-BoldItalic
+/Subtype /Type1
+/Encoding /WinAnsiEncoding
+/FirstChar 32
+/LastChar 255
+>>
+endobj
+19 0 obj
+<<
+/Type /Font
+/BaseFont /ZapfDingbats
+/Subtype /Type1
+/FirstChar 32
+/LastChar 255
+>>
+endobj
+20 0 obj
+<<
+/Type /Font
+/BaseFont /Symbol
+/Subtype /Type1
+/FirstChar 32
+/LastChar 255
+>>
+endobj
+2 0 obj
+<<
+/ProcSet [/PDF /Text /ImageB /ImageC /ImageI]
+/Font <<
+/F1 7 0 R
+/F2 8 0 R
+/F3 9 0 R
+/F4 10 0 R
+/F5 11 0 R
+/F6 12 0 R
+/F7 13 0 R
+/F8 14 0 R
+/F9 15 0 R
+/F10 16 0 R
+/F11 17 0 R
+/F12 18 0 R
+/F13 19 0 R
+/F14 20 0 R
+>>
+/XObject <<
+>>
+>>
+endobj
+21 0 obj
+<<
+/Producer (jsPDF 4.2.1)
+/CreationDate (D:20261207062214+05'30')
+>>
+endobj
+22 0 obj
+<<
+/Type /Catalog
+/Pages 1 0 R
+/OpenAction [3 0 R /FitH null]
+/PageLayout /OneColumn
+>>
+endobj
+xref
+0 23
+0000000000 65535 f 
+0000009211 00000 n 
+0000011036 00000 n 
+0000000015 00000 n 
+0000000152 00000 n 
+0000008473 00000 n 
+0000008610 00000 n 
+0000009274 00000 n 
+0000009399 00000 n 
+0000009529 00000 n 
+0000009662 00000 n 
+0000009800 00000 n 
+0000009924 00000 n 
+0000010053 00000 n 
+0000010185 00000 n 
+0000010321 00000 n 
+0000010449 00000 n 
+0000010576 00000 n 
+0000010705 00000 n 
+0000010838 00000 n 
+0000010940 00000 n 
+0000011286 00000 n 
+0000011372 00000 n 
+trailer
+<<
+/Size 23
+/Root 22 0 R
+/Info 21 0 R
+/ID [ <8FFCC69BB6A3B492244F73C316882019> <8FFCC69BB6A3B492244F73C316882019> ]
+>>
+startxref
+11476
+%%EOF

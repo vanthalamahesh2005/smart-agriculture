@@ -4,7 +4,7 @@ import { Mic, MicOff, Volume2, VolumeX, X, Sparkles, Send, Bot, Check, ArrowRigh
 import { useNavigate } from 'react-router-dom';
 
 export default function VoiceModal({ isOpen, onClose }) {
-  const { language, togglePump, t, showToast } = useApp();
+  const { language, setLanguage, togglePump, t, showToast } = useApp();
   const navigate = useNavigate();
 
   const [isListening, setIsListening] = useState(false);
@@ -31,13 +31,19 @@ export default function VoiceModal({ isOpen, onClose }) {
 
   if (!isOpen) return null;
 
-  // Speak response out loud using Web Speech API
+  // Speak response out loud using Web Speech API (with Telugu te-IN voice selection)
   const speakText = (text, langCode = language === 'te' ? 'te-IN' : 'en-IN') => {
     if (!('speechSynthesis' in window)) return;
     window.speechSynthesis.cancel();
 
     const utterance = new SpeechSynthesisUtterance(text);
     utterance.lang = langCode;
+    const voices = window.speechSynthesis.getVoices();
+    const prefix = langCode.toLowerCase().startsWith('te') ? 'te' : 'en-in';
+    const matchedVoice =
+      voices.find((v) => v.lang.toLowerCase().startsWith(prefix)) ||
+      voices.find((v) => v.name.toLowerCase().includes(prefix === 'te' ? 'telugu' : 'india'));
+    if (matchedVoice) utterance.voice = matchedVoice;
     utterance.rate = 0.95;
 
     utterance.onstart = () => setIsSpeaking(true);
@@ -193,12 +199,20 @@ export default function VoiceModal({ isOpen, onClose }) {
               </p>
             </div>
           </div>
-          <button
-            onClick={onClose}
-            className="p-1.5 rounded-full hover:bg-white/20 text-white/90 transition-colors"
-          >
-            <X className="w-5 h-5" />
-          </button>
+          <div className="flex items-center gap-2">
+            <button
+              onClick={() => setLanguage(language === 'te' ? 'en' : 'te')}
+              className="px-2.5 py-1 rounded-lg bg-white/20 hover:bg-white/30 text-xs font-bold text-white transition-colors"
+            >
+              {language === 'te' ? 'EN' : 'తెలుగు'}
+            </button>
+            <button
+              onClick={onClose}
+              className="p-1.5 rounded-full hover:bg-white/20 text-white/90 transition-colors"
+            >
+              <X className="w-5 h-5" />
+            </button>
+          </div>
         </div>
 
         {/* Content Body */}

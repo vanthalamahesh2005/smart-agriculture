@@ -19,7 +19,14 @@ export function AppProvider({ children }) {
   // 3. User Authentication & Profile
   const [user, setUser] = useState(() => {
     const saved = localStorage.getItem('agri_user');
-    return saved ? JSON.parse(saved) : defaultFarmerProfile;
+    if (saved) {
+      const parsed = JSON.parse(saved);
+      if (parsed?.name === 'Ramesh Varma') {
+        return { ...parsed, name: 'YTC Pedabayalu', teluguName: 'YTC పెదబయలు' };
+      }
+      return parsed;
+    }
+    return defaultFarmerProfile;
   });
 
   const [isLoggedIn, setIsLoggedIn] = useState(() => {

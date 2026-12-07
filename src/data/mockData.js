@@ -507,8 +507,8 @@ export const satelliteNdviData = {
 };
 
 export const defaultFarmerProfile = {
-  name: 'Ramesh Varma',
-  teluguName: 'రమేష్ వర్మ',
+  name: 'YTC Pedabayalu',
+  teluguName: 'YTC పెదబయలు',
   kisanId: 'KISAN-TS-2024-88392',
   phone: '+91 98480 22334',
   village: 'Paderu Mandal',

@@ -85,9 +85,10 @@ const server = http.createServer(async (req, res) => {
     }
 
     const mode = body?.mode === 'pest' ? 'pest' : 'disease';
-    const modelId = mode === 'pest'
-      ? process.env.ROBOFLOW_PEST_MODEL_ID || ''
-      : process.env.ROBOFLOW_MODEL_ID || 'tomato-leaf-disease-detection/1';
+    const modelId =
+      (mode === 'pest' && process.env.ROBOFLOW_PEST_MODEL_ID) ||
+      process.env.ROBOFLOW_MODEL_ID ||
+      'tomato-leaf-disease-rxcft/3';
 
     if (!apiKey || apiKey === 'your_roboflow_api_key_here') {
       sendJson(res, 400, {
@@ -95,16 +96,13 @@ const server = http.createServer(async (req, res) => {
       });
       return;
     }
-    if (!modelId) {
-      sendJson(res, 400, { error: 'Pest model is not configured. Set ROBOFLOW_PEST_MODEL_ID in .env and restart the backend.' });
-      return;
-    }
 
-    const { imageBase64 } = body || {};
-    if (!imageBase64 || typeof imageBase64 !== 'string') {
+    const rawImage = body?.imageBase64;
+    if (!rawImage || typeof rawImage !== 'string') {
       sendJson(res, 400, { error: 'Missing Base64 image data.' });
       return;
     }
+    const imageBase64 = rawImage.includes(',') ? rawImage.split(',')[1] : rawImage;
 
     try {
       // Send Base64 image to Roboflow Inference API (key stays on server)

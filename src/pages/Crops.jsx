@@ -112,6 +112,36 @@ export default function Crops() {
         </div>
       </div>
 
+      {/* Smart Crop Root & IoT Growth Showcase Banner */}
+      <div className="relative rounded-3xl overflow-hidden border border-emerald-400/25 shadow-xl h-52 sm:h-64 group">
+        <img
+          src="/images/crop-iot-hero.jpg"
+          alt="Smart Crop Root IoT Monitoring"
+          className="w-full h-full object-cover transition-transform duration-700 group-hover:scale-[1.03]"
+        />
+        <div className="absolute inset-0 bg-gradient-to-r from-[#07150e]/90 via-[#07150e]/45 to-transparent" />
+        <div className="absolute inset-0 p-5 sm:p-7 flex flex-col justify-between">
+          <div className="flex flex-wrap items-center gap-2">
+            <span className="px-3 py-1 rounded-full bg-slate-950/75 backdrop-blur-md border border-emerald-400/40 text-emerald-300 text-[11px] font-bold">
+              🌱 IoT Root-Zone Telemetry Active
+            </span>
+            <span className="px-3 py-1 rounded-full bg-slate-950/75 backdrop-blur-md border border-cyan-400/40 text-cyan-300 text-[11px] font-mono font-bold">
+              Moisture 68% · Optimal Growth
+            </span>
+          </div>
+          <div className="max-w-lg">
+            <h2 className="text-lg sm:text-xl font-extrabold text-white">
+              {language === 'te' ? 'పంటల పెరుగుదల & IoT వేరు పర్యవేక్షణ' : 'Precision Crop Lifecycle & Root-Zone Analytics'}
+            </h2>
+            <p className="text-xs text-slate-200/85 mt-1">
+              {language === 'te'
+                ? 'ప్రతి ప్లాట్ యొక్క నేల తేమ, పెరుగుదల దశ మరియు AI ఆరోగ్య విశ్లేషణ.'
+                : 'Real-time nutrient uptake tracking, growth stage monitoring, and AI Crop Doctor diagnostics.'}
+            </p>
+          </div>
+        </div>
+      </div>
+
       {/* Summary KPI Bar */}
       <div className="grid grid-cols-2 sm:grid-cols-4 gap-3 p-4 rounded-3xl bg-white dark:bg-slate-900 border border-slate-200/80 dark:border-slate-800 shadow-sm text-xs">
         <div>
